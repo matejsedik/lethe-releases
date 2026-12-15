@@ -1,5 +1,12 @@
 # Zoznam zmien
 
+## 1.1.0 – 2026-12-09
+
+- Fotky zmlúv z mobilu sa čítajú oveľa lepšie: program pred čítaním vyrovná tieň a tmavší okraj fotky. Na skúšobných fotkách nájde približne 89 % údajov namiesto 69 %.
+- Nové tlačidlo **Výsledok** (kláves V) ukáže stranu tak, ako bude vyzerať po začiernení.
+- Nové tlačidlo **Exportovať všetky** uloží naraz všetky skontrolované dokumenty, s jednou otázkou namiesto otázky pri každom.
+- Program si pamätá veľkosť okna a šírku stĺpcov.
+
 ## 1.0.1 – 2026-11-25
 
 - Vyčistený zoznam priezvisk: odstránené ženské tvary, ktoré program odvodí sám (napr. Muránska k Muránsky), a slovo „Neurčené“, ktoré nie je priezvisko.
